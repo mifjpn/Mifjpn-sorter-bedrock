@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn Inventory Sorter UI (RP)",
+    "description": "Clean Container Highlight UI for Mifjpn Sorter (MIT)",
+    "uuid": "4f711b3b-2fec-5929-9621-eba35beb3e79",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      80
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "description": "Sorter UI Resources",
+      "uuid": "25cc2707-3f91-5e4c-9582-34ed33e6ff17",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

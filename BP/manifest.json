@@ -1,0 +1,56 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn Inventory & Chest Sorter (BP)",
+    "description": "Sneak+Tap Chest/Barrel/Shulker or /scriptevent mifjpn:sort Stack Merger & Sorter (MIT)",
+    "uuid": "795434aa-92c4-5422-bbb5-224ecdc83784",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      80
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "description": "Sorter Behavior Data",
+      "uuid": "ed174826-64a7-5898-b3ad-d9443bedc9f5",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "description": "Sorter Script API",
+      "uuid": "a6c57692-43ea-5d83-90f0-3920d9eeca46",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.19.0"
+    },
+    {
+      "uuid": "4f711b3b-2fec-5929-9621-eba35beb3e79",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
