@@ -1,11 +1,10 @@
-# Mifjpn-sorter-bedrock
+# Mifjpn Inventory & Container Sorter — Bedrock Add-On (.mcaddon)
 
-Clean-room dark-slate inventory sorting grid & 128x slot highlight UI built from Python source (MIT)
+Clean-room MIT Bedrock Add-On (`RP` + `@minecraft/server` Script API `BP`) that merges partial stacks and sorts containers and player inventories.
 
-## Build from Source
+- **Sort Any Chest / Barrel / Shulker Box**: **Sneak + Tap / Left-Click** the container block.
+- **Sort Player Inventory (Hotbar Preserved)**: Sneak + Look straight down + Use item, or run `/scriptevent mifjpn:sort`.
 
 ```bash
 python build_sorter_bedrock.py
 ```
-
-Deterministically builds `Mifjpn-Sorter-Bedrock.mcpack` from source.
